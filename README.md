@@ -3,7 +3,7 @@
 
 **Course:** Computer Architecture  
 **Instructor:** Professor Hussain Pervez  
-**Students:** Arsalan Rashid (12008) and Abdullah Rasool (11014)  
+**Students:** Arsalan Rashid (12008) and Abdullah Rasool (11014)  Wasay Ali (wa11538)
 **Target board:** Digilent Basys 3  
 **FPGA:** Xilinx Artix-7 `xc7a35tcpg236-1`
 
@@ -480,6 +480,7 @@ The final normal-game RTL has not yet been verified on the physical board in thi
 |---|---:|
 | Arsalan Rashid | 12008 |
 | Abdullah Rasool | 11014 |
+| Wasay Ali | 11538 |
 
 ---
 
